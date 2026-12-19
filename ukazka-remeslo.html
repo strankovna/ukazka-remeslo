@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kovář &amp; Syn — Instalatérství a servis</title>
+  <style>
+    :root {
+      --bg: #09090B;
+      --surface: #111115;
+      --text: #F5F5F7;
+      --muted: #A1A1AA;
+      --hairline: rgba(255, 255, 255, 0.12);
+      --accent: #F5F5F7;
+      --accent-text: #09090B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    header {
+      border-bottom: 1px solid var(--hairline);
+      padding: 20px 0;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { font-weight: 600; letter-spacing: -0.02em; text-decoration: none; color: var(--text); }
+    .nav a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    .nav a:hover { color: var(--text); }
+    .hero { padding: 84px 0 64px; }
+    .eyebrow { color: var(--muted); font-size: 0.85rem; margin-bottom: 14px; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 600; letter-spacing: -0.035em; line-height: 1.06; max-width: 16ch; margin-bottom: 18px; }
+    .lead { color: var(--muted); max-width: 48ch; font-size: 1.08rem; margin-bottom: 28px; }
+    .btn {
+      display: inline-block; background: var(--accent); color: var(--accent-text);
+      text-decoration: none; font-weight: 500; padding: 12px 22px; border-radius: 980px;
+    }
+    section { padding: 64px 0; border-top: 1px solid var(--hairline); }
+    h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--hairline); border-radius: 14px; padding: 22px; }
+    .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .price { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
+    footer { border-top: 1px solid var(--hairline); padding: 28px 0 40px; color: var(--muted); font-size: 0.86rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: inherit; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">Kovář &amp; Syn</a>
+      <div style="display:flex;gap:20px;">
+        <a href="#sluzby">Služby</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero" style="border-top:none;">
+      <p class="eyebrow">Ukázkový web · Řemeslo &amp; servis</p>
+      <h1>Instalatérství bez čekání a složitostí.</h1>
+      <p class="lead">Havárie, výměny baterií i rozvody vody v Českých Budějovicích a okolí. Jasné ceny předem, domluva zprávou.</p>
+      <a class="btn" href="mailto:poptavky@priklad.cz?subject=Servis%20%E2%80%94%20Kov%C3%A1%C5%99%20%26%20Syn">Domluvit zásah</a>
+    </section>
+    <section id="sluzby">
+      <h2>Služby a orientační sazby</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Výjezd a diagnostika</h3>
+          <p>Rychlé zjištění závady, návrh řešení a rozpis materiálu.</p>
+          <div class="price">od 690 Kč</div>
+        </article>
+        <article class="card">
+          <h3>Baterie, odpady, armatury</h3>
+          <p>Montáž, přetěsnění a výměna běžných zařizovacích předmětů.</p>
+          <div class="price">od 1 200 Kč</div>
+        </article>
+        <article class="card">
+          <h3>Kotelny a rozvody</h3>
+          <p>Rekonstrukce stoupaček, přípojky a příprava na revizi.</p>
+          <div class="price">dle zaměření</div>
+        </article>
+      </div>
+    </section>
+    <section id="kontakt">
+      <h2>Provozní informace</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Dostupnost</h3>
+          <p>Po–Pá 7:00–18:00 · Pohotovost po domluvě.</p>
+        </div>
+        <div class="card">
+          <h3>Přímý e-mail</h3>
+          <p>poptavky@priklad.cz · Odpověď obvykle do 2 hodin.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Kovář &amp; Syn · Ukázka Stránkovna</span>
+    <a href="mailto:poptavky@priklad.cz">poptavky@priklad.cz</a>
+  </footer>
+</body>
+</html>
